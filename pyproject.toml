@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csvjoin"
+version = "0.1.0"
+description = "Join two CSV files on key columns from the command line: inner, left, right and full outer joins, in pure Python."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["csv", "join", "merge", "data", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+csvjoin = "csvjoin.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/zhengas2o3/csvjoin"
+Repository = "https://github.com/zhengas2o3/csvjoin"
+Issues = "https://github.com/zhengas2o3/csvjoin/issues"
+
+[tool.setuptools.packages.find]
+include = ["csvjoin*"]
